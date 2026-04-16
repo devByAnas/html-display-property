@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: yellow;
+    text-align: center;
+    font-size: 50px;
+}
+
+.parent-ul {
+    font-size: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    background-color: ghostwhite;
+}
+
+.parent-ul-one {
+    font-size: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    background-color: ghostwhite;
+}
+
+.parent-ul-two {
+    font-size: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-align: center;
+    align-items: center;
+    background-color: ghostwhite;
+}
